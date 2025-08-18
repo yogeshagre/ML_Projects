@@ -31,4 +31,6 @@ def assign_discount(row):
 data['recommended_discount'] = data.apply(assign_discount, axis=1)
 data.to_csv('first_order_discount.csv', index=False)
 
+
 print("✅ Data Generated and saved to first_order_discount.csv")
+print("hi")
